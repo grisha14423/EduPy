@@ -1,0 +1,6 @@
+.venv
+.idea
+/gpt2-medium-355M.pth
+/gpt2-small-124M.pth
+review_classifier.pth
+model_and_optimizer.pth
